@@ -1,4 +1,4 @@
-FROM node:26.13.0-slim@sha256:e4db4c914bf8ad241bd24804fc25d272d89bad97e68cdc8a1414862790a02c39 AS base
+FROM node:26.13.1-slim@sha256:abe7e5a82b61a8ef67b315b85497c9e65173387ccf2f4a029248184b8e020be5 AS base
 
 # Node.js 25 and newer ship without corepack: install the pnpm that package.json's packageManager names, so that field
 # stays the one place the version is set. pnpm's own install script links its native binary in place of a
